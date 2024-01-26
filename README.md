@@ -1,4 +1,6 @@
-# Plugin de plugin (in alpha)
+# Plugin de error (in alpha)
+
+Este pacote é um conjunto de classes utilizadas para lidar com erros conhecidos, erros lançados pelo programador de forma consciente. Diferentemente de erros genéricos utilizando a classe padrão do JavaScript `Error`, com essas classes é possível localizar e dar feedback sobre erros de negócios.
 
 ## Instalação
 
@@ -6,7 +8,7 @@ Para instalar o plugin, basta executar o seguinte comando:
 
 ```bash
 npm config set @mosconautas:registry https://npm.pkg.github.com/mosconautas
-npm install @mosconautas/plugin
+npm install @mosconautas/error
 ```
 
 ## Contribuindo
