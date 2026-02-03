@@ -1,16 +1,20 @@
 import { ArgumentException } from "./argument-exception";
 
 export class ArgumentParamException extends ArgumentException {
-    constructor(public readonly params: any, public readonly error: Record<string, any>) {
-        super(JSON.stringify(error));
+    public readonly params: any;
+    public readonly errors: Error[];
+
+    constructor(params: any, errors: Error[], message: string = "One or more parameters are not valid") {
+        super(message);
+
+        this.params = params;
+        this.errors = errors;
     }
 
     public toJSON(): Record<string, any> {
-        return {
-            name: this.name,
-            message: this.message,
+        return Object.assign(super.toJSON(), {
             params: this.params,
-            error: this.error,
-        };
+            errors: this.errors,
+        });
     }
 }

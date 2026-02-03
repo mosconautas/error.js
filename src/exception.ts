@@ -23,7 +23,7 @@ export class Exception extends Error {
             this.message = arguments[1];
             this.timestamp = new Date();
         } else {
-            this.name = "DomainError";
+            this.name = this.constructor.name;
             this.message = arguments[0];
             this.timestamp = arguments[1] ?? new Date();
         }
