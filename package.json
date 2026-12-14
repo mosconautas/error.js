@@ -7,9 +7,13 @@
     "author": "DouglasSerena",
     "description": "This is a error plugin of mosconautas",
     "license": "GPL-3.0",
+    "publishConfig": {
+        "access": "public",
+        "registry": "https://registry.npmjs.org"
+    },
     "repository": {
         "type": "git",
-        "url": "git@github.com:mosconautas/error.js.git"
+        "url": "git+https://github.com/mosconautas/error.js.git"
     },
     "scripts": {
         "build": "tsc -p tsconfig.build.json",
@@ -27,5 +31,9 @@
         "jest": "^29.7.0",
         "tsx": "^3.14.0",
         "typescript": "^5.1.6"
+    },
+    "homepage": "https://github.com/mosconautas/error.js#readme",
+    "bugs": {
+        "url": "https://github.com/mosconautas/error.js/issues"
     }
 }
